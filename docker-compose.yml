@@ -1,0 +1,14 @@
+# version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: django_api
+    ports:
+      - "8005:8000"   # mappe le port 8005 de l'hôte vers le 8000 du conteneur
+    volumes:
+      - .:/app        # monte le code pour le développement (hot reload)
+      - ./media:/app/media  # persiste les fichiers uploadés
+    environment:
+      - DEBUG=1
+      - DJANGO_ALLOWED_HOSTS=localhost 127.0.0.1 [::1]

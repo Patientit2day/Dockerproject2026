@@ -1,0 +1,11 @@
+env/
+.git
+__pycache__
+*.pyc
+.DS_Store
+media/
+*.sqlite3
+.dockerignore
+Dockerfile
+docker-compose.yml
+README.md

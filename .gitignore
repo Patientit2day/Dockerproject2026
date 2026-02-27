@@ -1,0 +1,27 @@
+# Environnement virtuel (si tu en as un)
+env/
+venv/
+
+# Base de données SQLite
+*.sqlite3
+*.db
+
+# Fichiers médias uploadés
+/media/
+
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+
+# Fichiers de configuration sensibles
+.env
+*.env
+
+# Docker (optionnel, mais on garde les fichiers Docker)
+# !.dockerignore
+# !Dockerfile
+# !docker-compose.yml
+
+# Divers
+.DS_Store
+*.log
